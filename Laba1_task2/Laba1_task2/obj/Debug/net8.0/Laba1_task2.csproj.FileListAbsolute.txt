@@ -1,0 +1,14 @@
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\bin\Debug\net8.0\Laba1_task2.exe
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\bin\Debug\net8.0\Laba1_task2.deps.json
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\bin\Debug\net8.0\Laba1_task2.runtimeconfig.json
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\bin\Debug\net8.0\Laba1_task2.dll
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\bin\Debug\net8.0\Laba1_task2.pdb
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\Laba1_task2.GeneratedMSBuildEditorConfig.editorconfig
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\Laba1_task2.AssemblyInfoInputs.cache
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\Laba1_task2.AssemblyInfo.cs
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\Laba1_task2.csproj.CoreCompileInputs.cache
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\Laba1_task2.dll
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\refint\Laba1_task2.dll
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\Laba1_task2.pdb
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\Laba1_task2.genruntimeconfig.cache
+E:\Uni\Programing\2Term\Laba1_task2\Laba1_task2\obj\Debug\net8.0\ref\Laba1_task2.dll

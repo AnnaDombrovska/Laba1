@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Uni\\Programing\\2Term\\Laba1_task2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E55ECF9-9925-412E-8AA7-C6C1CAA8B0DC}|Laba1_task2\\Laba1_task2.csproj|e:\\uni\\programing\\2term\\laba1_task2\\laba1_task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E55ECF9-9925-412E-8AA7-C6C1CAA8B0DC}|Laba1_task2\\Laba1_task2.csproj|solutionrelative:laba1_task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Uni\\Programing\\2Term\\Laba1_task2\\Laba1_task2\\Program.cs",
+              "RelativeDocumentMoniker": "Laba1_task2\\Program.cs",
+              "ToolTip": "E:\\Uni\\Programing\\2Term\\Laba1_task2\\Laba1_task2\\Program.cs",
+              "RelativeToolTip": "Laba1_task2\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwEwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T16:26:54.298Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
